@@ -1,0 +1,666 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		962CF13E2EC909C300F3FCC5 /* Swift_Roku_RemoteApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 962CF13D2EC909C300F3FCC5 /* Swift_Roku_RemoteApp.swift */; };
+		962CF1402EC909C300F3FCC5 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 962CF13F2EC909C300F3FCC5 /* ContentView.swift */; };
+		962CF1422EC909C600F3FCC5 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 962CF1412EC909C600F3FCC5 /* Assets.xcassets */; };
+		962CF1452EC909C600F3FCC5 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 962CF1442EC909C600F3FCC5 /* Preview Assets.xcassets */; };
+		962CF14F2EC909C600F3FCC5 /* Swift_Roku_RemoteTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 962CF14E2EC909C600F3FCC5 /* Swift_Roku_RemoteTests.swift */; };
+		962CF1592EC909C600F3FCC5 /* Swift_Roku_RemoteUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 962CF1582EC909C600F3FCC5 /* Swift_Roku_RemoteUITests.swift */; };
+		962CF15B2EC909C600F3FCC5 /* Swift_Roku_RemoteUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 962CF15A2EC909C600F3FCC5 /* Swift_Roku_RemoteUITestsLaunchTests.swift */; };
+		962CF1772EC90A8A00F3FCC5 /* RokuRemoteApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 962CF1672EC90A8900F3FCC5 /* RokuRemoteApp.swift */; };
+		962CF1782EC90A8A00F3FCC5 /* Swift_Roku_RemoteApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 962CF1692EC90A8900F3FCC5 /* Swift_Roku_RemoteApp.swift */; };
+		962CF1792EC90A8A00F3FCC5 /* RokuDevice.swift in Sources */ = {isa = PBXBuildFile; fileRef = 962CF16B2EC90A8900F3FCC5 /* RokuDevice.swift */; };
+		962CF17A2EC90A8A00F3FCC5 /* RokuAPIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 962CF16D2EC90A8900F3FCC5 /* RokuAPIService.swift */; };
+		962CF17B2EC90A8A00F3FCC5 /* RokuDiscoveryService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 962CF16E2EC90A8900F3FCC5 /* RokuDiscoveryService.swift */; };
+		962CF17C2EC90A8A00F3FCC5 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 962CF1702EC90A8A00F3FCC5 /* SettingsView.swift */; };
+		962CF17D2EC90A8A00F3FCC5 /* RemoteControlView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 962CF1712EC90A8A00F3FCC5 /* RemoteControlView.swift */; };
+		962CF17E2EC90A8A00F3FCC5 /* DeviceDiscoveryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 962CF1722EC90A8A00F3FCC5 /* DeviceDiscoveryView.swift */; };
+		962CF17F2EC90A8A00F3FCC5 /* AppsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 962CF1732EC90A8A00F3FCC5 /* AppsView.swift */; };
+		962CF1802EC90A8A00F3FCC5 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 962CF1742EC90A8A00F3FCC5 /* ContentView.swift */; };
+		962CF1812EC90A8A00F3FCC5 /* RokuAppIDs.swift in Sources */ = {isa = PBXBuildFile; fileRef = 962CF1762EC90A8A00F3FCC5 /* RokuAppIDs.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		962CF14B2EC909C600F3FCC5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 962CF1322EC909C300F3FCC5 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 962CF1392EC909C300F3FCC5;
+			remoteInfo = "Swift-Roku-Remote";
+		};
+		962CF1552EC909C600F3FCC5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 962CF1322EC909C300F3FCC5 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 962CF1392EC909C300F3FCC5;
+			remoteInfo = "Swift-Roku-Remote";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		962CF13A2EC909C300F3FCC5 /* Swift-Roku-Remote.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Swift-Roku-Remote.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		962CF13D2EC909C300F3FCC5 /* Swift_Roku_RemoteApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Swift_Roku_RemoteApp.swift; sourceTree = "<group>"; };
+		962CF13F2EC909C300F3FCC5 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		962CF1412EC909C600F3FCC5 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		962CF1442EC909C600F3FCC5 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		962CF14A2EC909C600F3FCC5 /* Swift-Roku-RemoteTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Swift-Roku-RemoteTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		962CF14E2EC909C600F3FCC5 /* Swift_Roku_RemoteTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Swift_Roku_RemoteTests.swift; sourceTree = "<group>"; };
+		962CF1542EC909C600F3FCC5 /* Swift-Roku-RemoteUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Swift-Roku-RemoteUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		962CF1582EC909C600F3FCC5 /* Swift_Roku_RemoteUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Swift_Roku_RemoteUITests.swift; sourceTree = "<group>"; };
+		962CF15A2EC909C600F3FCC5 /* Swift_Roku_RemoteUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Swift_Roku_RemoteUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		962CF1672EC90A8900F3FCC5 /* RokuRemoteApp.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RokuRemoteApp.swift; sourceTree = "<group>"; };
+		962CF1682EC90A8900F3FCC5 /* RokuRemote-Bridging-Header.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "RokuRemote-Bridging-Header.h"; sourceTree = "<group>"; };
+		962CF1692EC90A8900F3FCC5 /* Swift_Roku_RemoteApp.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Swift_Roku_RemoteApp.swift; sourceTree = "<group>"; };
+		962CF16B2EC90A8900F3FCC5 /* RokuDevice.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RokuDevice.swift; sourceTree = "<group>"; };
+		962CF16D2EC90A8900F3FCC5 /* RokuAPIService.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RokuAPIService.swift; sourceTree = "<group>"; };
+		962CF16E2EC90A8900F3FCC5 /* RokuDiscoveryService.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RokuDiscoveryService.swift; sourceTree = "<group>"; };
+		962CF1702EC90A8A00F3FCC5 /* SettingsView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		962CF1712EC90A8A00F3FCC5 /* RemoteControlView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RemoteControlView.swift; sourceTree = "<group>"; };
+		962CF1722EC90A8A00F3FCC5 /* DeviceDiscoveryView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DeviceDiscoveryView.swift; sourceTree = "<group>"; };
+		962CF1732EC90A8A00F3FCC5 /* AppsView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AppsView.swift; sourceTree = "<group>"; };
+		962CF1742EC90A8A00F3FCC5 /* ContentView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		962CF1762EC90A8A00F3FCC5 /* RokuAppIDs.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RokuAppIDs.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		962CF1372EC909C300F3FCC5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		962CF1472EC909C600F3FCC5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		962CF1512EC909C600F3FCC5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		962CF1312EC909C300F3FCC5 = {
+			isa = PBXGroup;
+			children = (
+				962CF13C2EC909C300F3FCC5 /* Swift-Roku-Remote */,
+				962CF14D2EC909C600F3FCC5 /* Swift-Roku-RemoteTests */,
+				962CF1572EC909C600F3FCC5 /* Swift-Roku-RemoteUITests */,
+				962CF13B2EC909C300F3FCC5 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		962CF13B2EC909C300F3FCC5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				962CF13A2EC909C300F3FCC5 /* Swift-Roku-Remote.app */,
+				962CF14A2EC909C600F3FCC5 /* Swift-Roku-RemoteTests.xctest */,
+				962CF1542EC909C600F3FCC5 /* Swift-Roku-RemoteUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		962CF13C2EC909C300F3FCC5 /* Swift-Roku-Remote */ = {
+			isa = PBXGroup;
+			children = (
+				962CF16C2EC90A8900F3FCC5 /* Services */,
+				962CF13D2EC909C300F3FCC5 /* Swift_Roku_RemoteApp.swift */,
+				962CF13F2EC909C300F3FCC5 /* ContentView.swift */,
+				962CF1742EC90A8A00F3FCC5 /* ContentView.swift */,
+				962CF1752EC90A8A00F3FCC5 /* Helpers */,
+				962CF16A2EC90A8900F3FCC5 /* Models */,
+				962CF1682EC90A8900F3FCC5 /* RokuRemote-Bridging-Header.h */,
+				962CF1672EC90A8900F3FCC5 /* RokuRemoteApp.swift */,
+				962CF1692EC90A8900F3FCC5 /* Swift_Roku_RemoteApp.swift */,
+				962CF16F2EC90A8A00F3FCC5 /* Views */,
+				962CF1412EC909C600F3FCC5 /* Assets.xcassets */,
+				962CF1432EC909C600F3FCC5 /* Preview Content */,
+			);
+			path = "Swift-Roku-Remote";
+			sourceTree = "<group>";
+		};
+		962CF1432EC909C600F3FCC5 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				962CF1442EC909C600F3FCC5 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		962CF14D2EC909C600F3FCC5 /* Swift-Roku-RemoteTests */ = {
+			isa = PBXGroup;
+			children = (
+				962CF14E2EC909C600F3FCC5 /* Swift_Roku_RemoteTests.swift */,
+			);
+			path = "Swift-Roku-RemoteTests";
+			sourceTree = "<group>";
+		};
+		962CF1572EC909C600F3FCC5 /* Swift-Roku-RemoteUITests */ = {
+			isa = PBXGroup;
+			children = (
+				962CF1582EC909C600F3FCC5 /* Swift_Roku_RemoteUITests.swift */,
+				962CF15A2EC909C600F3FCC5 /* Swift_Roku_RemoteUITestsLaunchTests.swift */,
+			);
+			path = "Swift-Roku-RemoteUITests";
+			sourceTree = "<group>";
+		};
+		962CF16A2EC90A8900F3FCC5 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				962CF16B2EC90A8900F3FCC5 /* RokuDevice.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		962CF16C2EC90A8900F3FCC5 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				962CF16D2EC90A8900F3FCC5 /* RokuAPIService.swift */,
+				962CF16E2EC90A8900F3FCC5 /* RokuDiscoveryService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		962CF16F2EC90A8A00F3FCC5 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				962CF1702EC90A8A00F3FCC5 /* SettingsView.swift */,
+				962CF1712EC90A8A00F3FCC5 /* RemoteControlView.swift */,
+				962CF1722EC90A8A00F3FCC5 /* DeviceDiscoveryView.swift */,
+				962CF1732EC90A8A00F3FCC5 /* AppsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		962CF1752EC90A8A00F3FCC5 /* Helpers */ = {
+			isa = PBXGroup;
+			children = (
+				962CF1762EC90A8A00F3FCC5 /* RokuAppIDs.swift */,
+			);
+			path = Helpers;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		962CF1392EC909C300F3FCC5 /* Swift-Roku-Remote */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 962CF15E2EC909C600F3FCC5 /* Build configuration list for PBXNativeTarget "Swift-Roku-Remote" */;
+			buildPhases = (
+				962CF1362EC909C300F3FCC5 /* Sources */,
+				962CF1372EC909C300F3FCC5 /* Frameworks */,
+				962CF1382EC909C300F3FCC5 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Swift-Roku-Remote";
+			productName = "Swift-Roku-Remote";
+			productReference = 962CF13A2EC909C300F3FCC5 /* Swift-Roku-Remote.app */;
+			productType = "com.apple.product-type.application";
+		};
+		962CF1492EC909C600F3FCC5 /* Swift-Roku-RemoteTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 962CF1612EC909C600F3FCC5 /* Build configuration list for PBXNativeTarget "Swift-Roku-RemoteTests" */;
+			buildPhases = (
+				962CF1462EC909C600F3FCC5 /* Sources */,
+				962CF1472EC909C600F3FCC5 /* Frameworks */,
+				962CF1482EC909C600F3FCC5 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				962CF14C2EC909C600F3FCC5 /* PBXTargetDependency */,
+			);
+			name = "Swift-Roku-RemoteTests";
+			productName = "Swift-Roku-RemoteTests";
+			productReference = 962CF14A2EC909C600F3FCC5 /* Swift-Roku-RemoteTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		962CF1532EC909C600F3FCC5 /* Swift-Roku-RemoteUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 962CF1642EC909C600F3FCC5 /* Build configuration list for PBXNativeTarget "Swift-Roku-RemoteUITests" */;
+			buildPhases = (
+				962CF1502EC909C600F3FCC5 /* Sources */,
+				962CF1512EC909C600F3FCC5 /* Frameworks */,
+				962CF1522EC909C600F3FCC5 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				962CF1562EC909C600F3FCC5 /* PBXTargetDependency */,
+			);
+			name = "Swift-Roku-RemoteUITests";
+			productName = "Swift-Roku-RemoteUITests";
+			productReference = 962CF1542EC909C600F3FCC5 /* Swift-Roku-RemoteUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		962CF1322EC909C300F3FCC5 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1430;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					962CF1392EC909C300F3FCC5 = {
+						CreatedOnToolsVersion = 14.3.1;
+					};
+					962CF1492EC909C600F3FCC5 = {
+						CreatedOnToolsVersion = 14.3.1;
+						TestTargetID = 962CF1392EC909C300F3FCC5;
+					};
+					962CF1532EC909C600F3FCC5 = {
+						CreatedOnToolsVersion = 14.3.1;
+						TestTargetID = 962CF1392EC909C300F3FCC5;
+					};
+				};
+			};
+			buildConfigurationList = 962CF1352EC909C300F3FCC5 /* Build configuration list for PBXProject "Swift-Roku-Remote" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 962CF1312EC909C300F3FCC5;
+			productRefGroup = 962CF13B2EC909C300F3FCC5 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				962CF1392EC909C300F3FCC5 /* Swift-Roku-Remote */,
+				962CF1492EC909C600F3FCC5 /* Swift-Roku-RemoteTests */,
+				962CF1532EC909C600F3FCC5 /* Swift-Roku-RemoteUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		962CF1382EC909C300F3FCC5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				962CF1452EC909C600F3FCC5 /* Preview Assets.xcassets in Resources */,
+				962CF1422EC909C600F3FCC5 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		962CF1482EC909C600F3FCC5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		962CF1522EC909C600F3FCC5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		962CF1362EC909C300F3FCC5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				962CF1402EC909C300F3FCC5 /* ContentView.swift in Sources */,
+				962CF17D2EC90A8A00F3FCC5 /* RemoteControlView.swift in Sources */,
+				962CF1802EC90A8A00F3FCC5 /* ContentView.swift in Sources */,
+				962CF1812EC90A8A00F3FCC5 /* RokuAppIDs.swift in Sources */,
+				962CF17C2EC90A8A00F3FCC5 /* SettingsView.swift in Sources */,
+				962CF1792EC90A8A00F3FCC5 /* RokuDevice.swift in Sources */,
+				962CF17F2EC90A8A00F3FCC5 /* AppsView.swift in Sources */,
+				962CF13E2EC909C300F3FCC5 /* Swift_Roku_RemoteApp.swift in Sources */,
+				962CF17A2EC90A8A00F3FCC5 /* RokuAPIService.swift in Sources */,
+				962CF17B2EC90A8A00F3FCC5 /* RokuDiscoveryService.swift in Sources */,
+				962CF1782EC90A8A00F3FCC5 /* Swift_Roku_RemoteApp.swift in Sources */,
+				962CF1772EC90A8A00F3FCC5 /* RokuRemoteApp.swift in Sources */,
+				962CF17E2EC90A8A00F3FCC5 /* DeviceDiscoveryView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		962CF1462EC909C600F3FCC5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				962CF14F2EC909C600F3FCC5 /* Swift_Roku_RemoteTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		962CF1502EC909C600F3FCC5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				962CF1592EC909C600F3FCC5 /* Swift_Roku_RemoteUITests.swift in Sources */,
+				962CF15B2EC909C600F3FCC5 /* Swift_Roku_RemoteUITestsLaunchTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		962CF14C2EC909C600F3FCC5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 962CF1392EC909C300F3FCC5 /* Swift-Roku-Remote */;
+			targetProxy = 962CF14B2EC909C600F3FCC5 /* PBXContainerItemProxy */;
+		};
+		962CF1562EC909C600F3FCC5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 962CF1392EC909C300F3FCC5 /* Swift-Roku-Remote */;
+			targetProxy = 962CF1552EC909C600F3FCC5 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		962CF15C2EC909C600F3FCC5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		962CF15D2EC909C600F3FCC5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		962CF15F2EC909C600F3FCC5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Swift-Roku-Remote/Preview Content\"";
+				DEVELOPMENT_TEAM = 92698P7GR3;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "JHP.Swift-Roku-Remote";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		962CF1602EC909C600F3FCC5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Swift-Roku-Remote/Preview Content\"";
+				DEVELOPMENT_TEAM = 92698P7GR3;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "JHP.Swift-Roku-Remote";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		962CF1622EC909C600F3FCC5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 92698P7GR3;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "JHP.Swift-Roku-RemoteTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Swift-Roku-Remote.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Swift-Roku-Remote";
+			};
+			name = Debug;
+		};
+		962CF1632EC909C600F3FCC5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 92698P7GR3;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "JHP.Swift-Roku-RemoteTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Swift-Roku-Remote.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Swift-Roku-Remote";
+			};
+			name = Release;
+		};
+		962CF1652EC909C600F3FCC5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 92698P7GR3;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "JHP.Swift-Roku-RemoteUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Swift-Roku-Remote";
+			};
+			name = Debug;
+		};
+		962CF1662EC909C600F3FCC5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 92698P7GR3;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "JHP.Swift-Roku-RemoteUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Swift-Roku-Remote";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		962CF1352EC909C300F3FCC5 /* Build configuration list for PBXProject "Swift-Roku-Remote" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				962CF15C2EC909C600F3FCC5 /* Debug */,
+				962CF15D2EC909C600F3FCC5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		962CF15E2EC909C600F3FCC5 /* Build configuration list for PBXNativeTarget "Swift-Roku-Remote" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				962CF15F2EC909C600F3FCC5 /* Debug */,
+				962CF1602EC909C600F3FCC5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		962CF1612EC909C600F3FCC5 /* Build configuration list for PBXNativeTarget "Swift-Roku-RemoteTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				962CF1622EC909C600F3FCC5 /* Debug */,
+				962CF1632EC909C600F3FCC5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		962CF1642EC909C600F3FCC5 /* Build configuration list for PBXNativeTarget "Swift-Roku-RemoteUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				962CF1652EC909C600F3FCC5 /* Debug */,
+				962CF1662EC909C600F3FCC5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 962CF1322EC909C300F3FCC5 /* Project object */;
+}

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Bucket
+   uuid = "F9E22F6E-E1BE-4AA6-A726-CFE0B8C2B81A"
+   type = "1"
+   version = "2.0">
+   <Breakpoints>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "AC484438-8FFD-4734-BD3A-AF422DEEADF5"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "Swift-Roku-Remote/Services/RokuAPIService.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "20"
+            endingLineNumber = "20"
+            landmarkName = "sendKeyPress(_:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "1625DFC6-F333-453C-BBC0-5CF75354096D"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "Swift-Roku-Remote/Services/RokuAPIService.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "29"
+            endingLineNumber = "29"
+            landmarkName = "sendKeyPress(_:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "D5B9D69F-2D43-4317-8C5C-004F90E35A4D"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "Swift-Roku-Remote/Services/RokuAPIService.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "26"
+            endingLineNumber = "26"
+            landmarkName = "sendKeyPress(_:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "D5B9D69F-2D43-4317-8C5C-004F90E35A4D - 18070d35f424ffa3"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(3) suspend resume partial function for Swift_Roku_Remote.RokuAPIService.sendKeyPress(Swift_Roku_Remote.RokuKey) async throws -&gt; ()"
+                  moduleName = "Swift-Roku-Remote"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/tejas/Downloads/Tejas/Learning/Swift-Roku-Remote/Swift-Roku-Remote/Services/RokuAPIService.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "27"
+                  endingLineNumber = "27"
+                  offsetFromSymbolStart = "192">
+               </Location>
+               <Location
+                  uuid = "D5B9D69F-2D43-4317-8C5C-004F90E35A4D - 18070d35f424ffa3"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(3) suspend resume partial function for Swift_Roku_Remote.RokuAPIService.sendKeyPress(Swift_Roku_Remote.RokuKey) async throws -&gt; ()"
+                  moduleName = "Swift-Roku-Remote"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/tejas/Downloads/Tejas/Learning/Swift-Roku-Remote/Swift-Roku-Remote/Services/RokuAPIService.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "27"
+                  endingLineNumber = "27"
+                  offsetFromSymbolStart = "436">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+   </Breakpoints>
+</Bucket>
