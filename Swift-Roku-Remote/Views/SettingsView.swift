@@ -54,6 +54,7 @@ struct SettingsView: View {
                 Section {
                     Button(role: .destructive) {
                         selectedDevice = nil
+                        DeviceStore.clear()
                     } label: {
                         HStack {
                             Spacer()

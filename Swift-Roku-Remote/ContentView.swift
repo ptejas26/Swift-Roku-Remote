@@ -8,16 +8,25 @@
 import SwiftUI
 
 struct ContentView: View {
-    @State private var selectedDevice: RokuDevice?
+    @State private var selectedDevice: RokuDevice? = DeviceStore.load()
     
     var body: some View {
         NavigationView {
             Group {
                 if let device = selectedDevice {
-                    MainTabView(device: device, selectedDevice: $selectedDevice)
+                    DeviceConnectionGateView(device: device, selectedDevice: $selectedDevice) { deviceInfo in
+                        MainTabView(device: device, deviceInfo: deviceInfo, selectedDevice: $selectedDevice)
+                    }
                 } else {
                     DeviceDiscoveryView(selectedDevice: $selectedDevice)
                 }
+            }
+        }
+        .onChange(of: selectedDevice) { newValue in
+            if let device = newValue {
+                DeviceStore.save(device: device)
+            } else {
+                DeviceStore.clear()
             }
         }
     }
@@ -25,11 +34,12 @@ struct ContentView: View {
 
 struct MainTabView: View {
     let device: RokuDevice
+    let deviceInfo: RokuDeviceInfo
     @Binding var selectedDevice: RokuDevice?
     
     var body: some View {
         TabView {
-            RemoteControlView(device: device)
+            RemoteControlView(device: device, deviceInfo: deviceInfo)
                 .tabItem {
                     Label("Remote", systemImage: "rectangle.connected.to.line.below")
                 }

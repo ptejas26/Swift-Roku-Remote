@@ -11,6 +11,9 @@ struct DeviceDiscoveryView: View {
     @StateObject private var discoveryService = RokuDiscoveryService()
     @Binding var selectedDevice: RokuDevice?
     @State private var showPermissionAlert = false
+    @State private var showSaveSheet = false
+    @State private var pendingDevice: RokuDevice?
+    @State private var customName: String = ""
     
     var body: some View {
         VStack(spacing: 20) {
@@ -41,7 +44,9 @@ struct DeviceDiscoveryView: View {
                 List {
                     ForEach(discoveryService.discoveredDevices) { device in
                         DeviceRow(device: device) {
-                            selectedDevice = device
+                            pendingDevice = device
+                            customName = device.name
+                            showSaveSheet = true
                         }
                     }
                 }
@@ -89,6 +94,73 @@ struct DeviceDiscoveryView: View {
             Button("Cancel", role: .cancel) {}
         } message: {
             Text("This app needs permission to scan your local network to discover Roku devices.")
+        }
+        .sheet(isPresented: $showSaveSheet) {
+            NavigationView {
+                VStack(spacing: 20) {
+                    Text("Save Roku Device")
+                        .font(.title2)
+                        .fontWeight(.bold)
+                        .padding(.top)
+                    
+                    if let device = pendingDevice {
+                        VStack(alignment: .leading, spacing: 8) {
+                            Text("Detected name: \(device.name)")
+                                .font(.subheadline)
+                                .foregroundColor(.secondary)
+                            
+                            Text("IP: \(device.ipAddress)")
+                                .font(.caption)
+                                .foregroundColor(.secondary)
+                        }
+                        .frame(maxWidth: .infinity, alignment: .leading)
+                        .padding(.horizontal)
+                    }
+                    
+                    VStack(alignment: .leading, spacing: 8) {
+                        Text("Custom name")
+                            .font(.subheadline)
+                        
+                        TextField("Living Room Roku", text: $customName)
+                            .textFieldStyle(RoundedBorderTextFieldStyle())
+                    }
+                    .padding(.horizontal)
+                    
+                    Spacer()
+                }
+                .toolbar {
+                    ToolbarItem(placement: .cancellationAction) {
+                        Button("Cancel") {
+                            showSaveSheet = false
+                            pendingDevice = nil
+                        }
+                    }
+                    ToolbarItem(placement: .confirmationAction) {
+                        Button("Save") {
+                            guard let baseDevice = pendingDevice else {
+                                showSaveSheet = false
+                                return
+                            }
+                            
+                            let trimmedName = customName.trimmingCharacters(in: .whitespacesAndNewlines)
+                            let finalName = trimmedName.isEmpty ? baseDevice.name : trimmedName
+                            
+                            let savedDevice = RokuDevice(
+                                id: baseDevice.id,
+                                name: finalName,
+                                ipAddress: baseDevice.ipAddress,
+                                port: baseDevice.port,
+                                serialNumber: baseDevice.serialNumber,
+                                deviceType: baseDevice.deviceType
+                            )
+                            
+                            selectedDevice = savedDevice
+                            showSaveSheet = false
+                            pendingDevice = nil
+                        }
+                    }
+                }
+            }
         }
     }
 }

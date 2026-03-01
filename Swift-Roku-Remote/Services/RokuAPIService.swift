@@ -76,7 +76,7 @@ class RokuAPIService: ObservableObject {
     
     // MARK: - Query Commands
     
-    func queryDeviceInfo() async throws -> [String: String] {
+    func queryDeviceInfo() async throws -> RokuDeviceInfo {
         let url = URL(string: "\(device.baseURL)/query/device-info")!
         var request = URLRequest(url: url)
         request.httpMethod = "GET"
@@ -84,10 +84,9 @@ class RokuAPIService: ObservableObject {
         
         let (data, response) = try await URLSession.shared.data(for: request)
         
-        if let httpResponse = response as? HTTPURLResponse,
-           httpResponse.statusCode == 200,
-           let xmlString = String(data: data, encoding: .utf8) {
-            return parseDeviceInfo(xmlString)
+        if let httpResponse = response as? HTTPURLResponse, httpResponse.statusCode == 200,
+           let deviceInfo = RokuDeviceInfoParser.parse(xmlData: data) {
+            return deviceInfo
         }
         
         throw RokuAPIError.invalidResponse
@@ -111,19 +110,6 @@ class RokuAPIService: ObservableObject {
     }
     
     // MARK: - Helper Methods
-    
-    private func parseDeviceInfo(_ xml: String) -> [String: String] {
-        var info: [String: String] = [:]
-        let tags = ["friendly-name", "model-name", "serial-number", "device-id", "vendor-name", "model-number"]
-        
-        for tag in tags {
-            if let value = extractValue(from: xml, tag: tag) {
-                info[tag] = value
-            }
-        }
-        
-        return info
-    }
     
     private func parseApps(_ xml: String) -> [RokuApp] {
         var apps: [RokuApp] = []
