@@ -7,14 +7,11 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		962CF13E2EC909C300F3FCC5 /* Swift_Roku_RemoteApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 962CF13D2EC909C300F3FCC5 /* Swift_Roku_RemoteApp.swift */; };
-		962CF1402EC909C300F3FCC5 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 962CF13F2EC909C300F3FCC5 /* ContentView.swift */; };
 		962CF1422EC909C600F3FCC5 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 962CF1412EC909C600F3FCC5 /* Assets.xcassets */; };
 		962CF1452EC909C600F3FCC5 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 962CF1442EC909C600F3FCC5 /* Preview Assets.xcassets */; };
 		962CF14F2EC909C600F3FCC5 /* Swift_Roku_RemoteTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 962CF14E2EC909C600F3FCC5 /* Swift_Roku_RemoteTests.swift */; };
 		962CF1592EC909C600F3FCC5 /* Swift_Roku_RemoteUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 962CF1582EC909C600F3FCC5 /* Swift_Roku_RemoteUITests.swift */; };
 		962CF15B2EC909C600F3FCC5 /* Swift_Roku_RemoteUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 962CF15A2EC909C600F3FCC5 /* Swift_Roku_RemoteUITestsLaunchTests.swift */; };
-		962CF1772EC90A8A00F3FCC5 /* RokuRemoteApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 962CF1672EC90A8900F3FCC5 /* RokuRemoteApp.swift */; };
 		962CF1782EC90A8A00F3FCC5 /* Swift_Roku_RemoteApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 962CF1692EC90A8900F3FCC5 /* Swift_Roku_RemoteApp.swift */; };
 		962CF1792EC90A8A00F3FCC5 /* RokuDevice.swift in Sources */ = {isa = PBXBuildFile; fileRef = 962CF16B2EC90A8900F3FCC5 /* RokuDevice.swift */; };
 		962CF17A2EC90A8A00F3FCC5 /* RokuAPIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 962CF16D2EC90A8900F3FCC5 /* RokuAPIService.swift */; };
@@ -23,8 +20,11 @@
 		962CF17D2EC90A8A00F3FCC5 /* RemoteControlView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 962CF1712EC90A8A00F3FCC5 /* RemoteControlView.swift */; };
 		962CF17E2EC90A8A00F3FCC5 /* DeviceDiscoveryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 962CF1722EC90A8A00F3FCC5 /* DeviceDiscoveryView.swift */; };
 		962CF17F2EC90A8A00F3FCC5 /* AppsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 962CF1732EC90A8A00F3FCC5 /* AppsView.swift */; };
-		962CF1802EC90A8A00F3FCC5 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 962CF1742EC90A8A00F3FCC5 /* ContentView.swift */; };
 		962CF1812EC90A8A00F3FCC5 /* RokuAppIDs.swift in Sources */ = {isa = PBXBuildFile; fileRef = 962CF1762EC90A8A00F3FCC5 /* RokuAppIDs.swift */; };
+		9681E6E12F54CADE00509092 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9681E6E02F54CADE00509092 /* ContentView.swift */; };
+		9681E6E32F54D4FB00509092 /* DeviceStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9681E6E22F54D4FB00509092 /* DeviceStore.swift */; };
+		9681E6E52F54DA8600509092 /* DeviceConnectionGateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9681E6E42F54DA8600509092 /* DeviceConnectionGateView.swift */; };
+		9681E6E72F54DCD000509092 /* RokuDeviceInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9681E6E62F54DCD000509092 /* RokuDeviceInfo.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -46,8 +46,6 @@
 
 /* Begin PBXFileReference section */
 		962CF13A2EC909C300F3FCC5 /* Swift-Roku-Remote.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Swift-Roku-Remote.app"; sourceTree = BUILT_PRODUCTS_DIR; };
-		962CF13D2EC909C300F3FCC5 /* Swift_Roku_RemoteApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Swift_Roku_RemoteApp.swift; sourceTree = "<group>"; };
-		962CF13F2EC909C300F3FCC5 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		962CF1412EC909C600F3FCC5 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		962CF1442EC909C600F3FCC5 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
 		962CF14A2EC909C600F3FCC5 /* Swift-Roku-RemoteTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Swift-Roku-RemoteTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -55,7 +53,6 @@
 		962CF1542EC909C600F3FCC5 /* Swift-Roku-RemoteUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Swift-Roku-RemoteUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		962CF1582EC909C600F3FCC5 /* Swift_Roku_RemoteUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Swift_Roku_RemoteUITests.swift; sourceTree = "<group>"; };
 		962CF15A2EC909C600F3FCC5 /* Swift_Roku_RemoteUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Swift_Roku_RemoteUITestsLaunchTests.swift; sourceTree = "<group>"; };
-		962CF1672EC90A8900F3FCC5 /* RokuRemoteApp.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RokuRemoteApp.swift; sourceTree = "<group>"; };
 		962CF1682EC90A8900F3FCC5 /* RokuRemote-Bridging-Header.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "RokuRemote-Bridging-Header.h"; sourceTree = "<group>"; };
 		962CF1692EC90A8900F3FCC5 /* Swift_Roku_RemoteApp.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Swift_Roku_RemoteApp.swift; sourceTree = "<group>"; };
 		962CF16B2EC90A8900F3FCC5 /* RokuDevice.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RokuDevice.swift; sourceTree = "<group>"; };
@@ -65,8 +62,11 @@
 		962CF1712EC90A8A00F3FCC5 /* RemoteControlView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RemoteControlView.swift; sourceTree = "<group>"; };
 		962CF1722EC90A8A00F3FCC5 /* DeviceDiscoveryView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DeviceDiscoveryView.swift; sourceTree = "<group>"; };
 		962CF1732EC90A8A00F3FCC5 /* AppsView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AppsView.swift; sourceTree = "<group>"; };
-		962CF1742EC90A8A00F3FCC5 /* ContentView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		962CF1762EC90A8A00F3FCC5 /* RokuAppIDs.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RokuAppIDs.swift; sourceTree = "<group>"; };
+		9681E6E02F54CADE00509092 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		9681E6E22F54D4FB00509092 /* DeviceStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceStore.swift; sourceTree = "<group>"; };
+		9681E6E42F54DA8600509092 /* DeviceConnectionGateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceConnectionGateView.swift; sourceTree = "<group>"; };
+		9681E6E62F54DCD000509092 /* RokuDeviceInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RokuDeviceInfo.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -118,13 +118,10 @@
 			isa = PBXGroup;
 			children = (
 				962CF16C2EC90A8900F3FCC5 /* Services */,
-				962CF13D2EC909C300F3FCC5 /* Swift_Roku_RemoteApp.swift */,
-				962CF13F2EC909C300F3FCC5 /* ContentView.swift */,
-				962CF1742EC90A8A00F3FCC5 /* ContentView.swift */,
+				9681E6E02F54CADE00509092 /* ContentView.swift */,
 				962CF1752EC90A8A00F3FCC5 /* Helpers */,
 				962CF16A2EC90A8900F3FCC5 /* Models */,
 				962CF1682EC90A8900F3FCC5 /* RokuRemote-Bridging-Header.h */,
-				962CF1672EC90A8900F3FCC5 /* RokuRemoteApp.swift */,
 				962CF1692EC90A8900F3FCC5 /* Swift_Roku_RemoteApp.swift */,
 				962CF16F2EC90A8A00F3FCC5 /* Views */,
 				962CF1412EC909C600F3FCC5 /* Assets.xcassets */,
@@ -161,6 +158,8 @@
 		962CF16A2EC90A8900F3FCC5 /* Models */ = {
 			isa = PBXGroup;
 			children = (
+				9681E6E62F54DCD000509092 /* RokuDeviceInfo.swift */,
+				9681E6E22F54D4FB00509092 /* DeviceStore.swift */,
 				962CF16B2EC90A8900F3FCC5 /* RokuDevice.swift */,
 			);
 			path = Models;
@@ -178,6 +177,7 @@
 		962CF16F2EC90A8A00F3FCC5 /* Views */ = {
 			isa = PBXGroup;
 			children = (
+				9681E6E42F54DA8600509092 /* DeviceConnectionGateView.swift */,
 				962CF1702EC90A8A00F3FCC5 /* SettingsView.swift */,
 				962CF1712EC90A8A00F3FCC5 /* RemoteControlView.swift */,
 				962CF1722EC90A8A00F3FCC5 /* DeviceDiscoveryView.swift */,
@@ -324,18 +324,18 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				962CF1402EC909C300F3FCC5 /* ContentView.swift in Sources */,
 				962CF17D2EC90A8A00F3FCC5 /* RemoteControlView.swift in Sources */,
-				962CF1802EC90A8A00F3FCC5 /* ContentView.swift in Sources */,
 				962CF1812EC90A8A00F3FCC5 /* RokuAppIDs.swift in Sources */,
 				962CF17C2EC90A8A00F3FCC5 /* SettingsView.swift in Sources */,
+				9681E6E72F54DCD000509092 /* RokuDeviceInfo.swift in Sources */,
 				962CF1792EC90A8A00F3FCC5 /* RokuDevice.swift in Sources */,
 				962CF17F2EC90A8A00F3FCC5 /* AppsView.swift in Sources */,
-				962CF13E2EC909C300F3FCC5 /* Swift_Roku_RemoteApp.swift in Sources */,
+				9681E6E52F54DA8600509092 /* DeviceConnectionGateView.swift in Sources */,
 				962CF17A2EC90A8A00F3FCC5 /* RokuAPIService.swift in Sources */,
 				962CF17B2EC90A8A00F3FCC5 /* RokuDiscoveryService.swift in Sources */,
 				962CF1782EC90A8A00F3FCC5 /* Swift_Roku_RemoteApp.swift in Sources */,
-				962CF1772EC90A8A00F3FCC5 /* RokuRemoteApp.swift in Sources */,
+				9681E6E32F54D4FB00509092 /* DeviceStore.swift in Sources */,
+				9681E6E12F54CADE00509092 /* ContentView.swift in Sources */,
 				962CF17E2EC90A8A00F3FCC5 /* DeviceDiscoveryView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

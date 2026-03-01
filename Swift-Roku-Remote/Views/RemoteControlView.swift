@@ -9,11 +9,13 @@ import SwiftUI
 
 struct RemoteControlView: View {
     let device: RokuDevice
+    let deviceInfo: RokuDeviceInfo
     @StateObject private var apiService: RokuAPIService
     @State private var controlMode: ControlMode = .cast
     
-    init(device: RokuDevice) {
+    init(device: RokuDevice, deviceInfo: RokuDeviceInfo) {
         self.device = device
+        self.deviceInfo = deviceInfo
         _apiService = StateObject(wrappedValue: RokuAPIService(device: device))
     }
     
@@ -42,7 +44,17 @@ struct RemoteControlView: View {
             }
         }
         .navigationBarTitleDisplayMode(.inline)
+        .onAppear {
+            if !supportsKeyboardMode, controlMode == .keyboard {
+                controlMode = .cast
+            }
+        }
     }
+    
+    private var supportsKeyboardMode: Bool { deviceInfo.supportsECSTextEdit }
+    private var supportsMicrophone: Bool { deviceInfo.supportsECSMicrophone }
+    private var supportsPowerControl: Bool { deviceInfo.isTV || deviceInfo.supportsCECPowerControl }
+    private var supportsVolumeControl: Bool { deviceInfo.isTV || deviceInfo.supportsCECVolumeControl }
     
     // MARK: - Device Control Section
     
@@ -50,19 +62,28 @@ struct RemoteControlView: View {
         VStack(spacing: 12) {
             HStack {
                 // Power Button
-                Button(action: {
-                    Task {
-                        try? await apiService.sendKeyPress(.power)
+                if supportsPowerControl {
+                    Button(action: {
+                        Task {
+                            do {
+                                try await apiService.sendKeyPress(.power)
+                            } catch {
+                                print(error.localizedDescription)
+                            }
+                        }
+                    }) {
+                        Image(systemName: "power")
+                            .font(.title2)
+                            .foregroundColor(.red)
+                            .frame(width: 44, height: 44)
+                            .overlay(
+                                Circle()
+                                    .stroke(Color.red, lineWidth: 2)
+                            )
                     }
-                }) {
-                    Image(systemName: "power")
-                        .font(.title2)
-                        .foregroundColor(.red)
+                } else {
+                    Color.clear
                         .frame(width: 44, height: 44)
-                        .overlay(
-                            Circle()
-                                .stroke(Color.red, lineWidth: 2)
-                        )
                 }
                 
                 Spacer()
@@ -96,12 +117,14 @@ struct RemoteControlView: View {
                             controlMode = .pointer
                         }
                         
-                        ControlModeButton(
-                            mode: .keyboard,
-                            isSelected: controlMode == .keyboard,
-                            icon: "123.rectangle"
-                        ) {
-                            controlMode = .keyboard
+                        if supportsKeyboardMode {
+                            ControlModeButton(
+                                mode: .keyboard,
+                                isSelected: controlMode == .keyboard,
+                                icon: "123.rectangle"
+                            ) {
+                                controlMode = .keyboard
+                            }
                         }
                     }
                 }
@@ -133,13 +156,16 @@ struct RemoteControlView: View {
             // Main plus-shaped button
             PlusShape()
                 .fill(Color(red: 0.416, green: 0.106, blue: 0.604)) // #6A1B9A purple
-                .frame(width: 200, height: 200)
                 .shadow(color: .black.opacity(0.3), radius: 8, x: 0, y: 4)
             
             // Darker purple OK button in center
             Button(action: {
                 Task {
-                    try? await apiService.sendKeyPress(.select)
+                    do {
+                        try await apiService.sendKeyPress(.select)
+                    } catch {
+                        print(error.localizedDescription)
+                    }
                 }
             }) {
                 Text("OK")
@@ -153,7 +179,11 @@ struct RemoteControlView: View {
             // Up Arrow - positioned on top arm
             Button(action: {
                 Task {
-                    try? await apiService.sendKeyPress(.up)
+                    do {
+                        try await apiService.sendKeyPress(.up)
+                    } catch {
+                        print(error.localizedDescription)
+                    }
                 }
             }) {
                 Image(systemName: "chevron.up")
@@ -216,22 +246,39 @@ struct RemoteControlView: View {
         VStack(spacing: 12) {
             // Volume Row
             HStack(spacing: 12) {
-                FunctionButton(icon: "speaker.slash") {
-                    Task {
-                        try? await apiService.sendKeyPress(.volumeMute)
+                if supportsVolumeControl {
+                    FunctionButton(icon: "speaker.slash") {
+                        Task {
+                            do {
+                                try await apiService.sendKeyPress(.volumeMute)
+                            } catch {
+                                print(error.localizedDescription)
+                            }
+                        }
                     }
-                }
-                
-                FunctionButton(icon: "speaker.wave.1") {
-                    Task {
-                        try? await apiService.sendKeyPress(.volumeDown)
+                    
+                    FunctionButton(icon: "speaker.wave.1") {
+                        Task {
+                            do {
+                                try await apiService.sendKeyPress(.volumeDown)
+                            } catch {
+                                print(error.localizedDescription)
+                            }
+                        }
                     }
-                }
-                
-                FunctionButton(icon: "speaker.wave.3") {
-                    Task {
-                        try? await apiService.sendKeyPress(.volumeUp)
+                    
+                    FunctionButton(icon: "speaker.wave.3") {
+                        Task {
+                            do {
+                                try await apiService.sendKeyPress(.volumeUp)
+                            } catch {
+                                print(error.localizedDescription)
+                            }
+                        }
                     }
+                } else {
+                    // Keep right-side layout stable when volume is unsupported.
+                    Spacer()
                 }
                 
                 Spacer()
@@ -243,12 +290,16 @@ struct RemoteControlView: View {
             
             // Control Row
             HStack(spacing: 12) {
-                FunctionButton(icon: "mic") {
-                    // Microphone action
+                if supportsMicrophone {
+                    FunctionButton(icon: "mic") {
+                        // Microphone action
+                    }
                 }
                 
-                FunctionButton(icon: "keyboard") {
-                    // Keyboard action
+                if supportsKeyboardMode {
+                    FunctionButton(icon: "keyboard") {
+                        // Keyboard action
+                    }
                 }
                 
                 FunctionButton(icon: "house.fill") {
@@ -294,19 +345,19 @@ struct RemoteControlView: View {
     
     private var appShortcutsSection: some View {
         HStack(spacing: 12) {
-            AppShortcutButton(appName: "Netflix", color: .red) {
+            AppShortcutButton(appName: "Netflix", color: .red, systemIconName: "play.rectangle.fill") {
                 Task {
                     try? await apiService.launchApp(RokuAppIDs.netflix)
                 }
             }
             
-            AppShortcutButton(appName: "YouTube", color: .red) {
+            AppShortcutButton(appName: "YouTube", color: .red, systemIconName: "play.rectangle.on.rectangle.fill") {
                 Task {
                     try? await apiService.launchApp(RokuAppIDs.youtube)
                 }
             }
             
-            AppShortcutButton(appName: "Spotify", color: .green) {
+            AppShortcutButton(appName: "Spotify", color: .green, systemIconName: "music.note.list") {
                 Task {
                     try? await apiService.launchApp(RokuAppIDs.spotify)
                 }
@@ -378,18 +429,30 @@ struct PlaybackButton: View {
 struct AppShortcutButton: View {
     let appName: String
     let color: Color
+    let systemIconName: String
     let action: () -> Void
     
     var body: some View {
         Button(action: action) {
-            Text(appName)
-                .font(.caption)
-                .fontWeight(.semibold)
-                .foregroundColor(.white)
-                .frame(maxWidth: .infinity)
-                .frame(height: 44)
-                .background(Color.gray.opacity(0.3))
-                .cornerRadius(12)
+            HStack(spacing: 6) {
+                Image(systemName: systemIconName)
+                    .font(.system(size: 16, weight: .semibold))
+                Text(appName)
+                    .font(.caption)
+                    .fontWeight(.semibold)
+            }
+            .foregroundColor(.white)
+            .frame(maxWidth: .infinity)
+            .frame(height: 44)
+            .background(
+                LinearGradient(
+                    colors: [color.opacity(0.9), color.opacity(0.7)],
+                    startPoint: .topLeading,
+                    endPoint: .bottomTrailing
+                )
+            )
+            .cornerRadius(12)
+            .shadow(color: color.opacity(0.5), radius: 4, x: 0, y: 2)
         }
     }
 }
@@ -510,3 +573,15 @@ struct PlusShape: Shape {
     }
 }
 
+#Preview {
+    RemoteControlView(
+        device: RokuDevice(name: "Roku 3", ipAddress: "192.168.100.15"),
+        deviceInfo: RokuDeviceInfo(values: [
+            "is-tv": "false",
+            "supports-ecs-textedit": "true",
+            "supports-ecs-microphone": "true",
+            "supports-cec-power-control": "false",
+            "supports-cec-audio-volume-control": "false"
+        ])
+    )
+}

@@ -7,7 +7,7 @@
 
 import Foundation
 
-struct RokuDevice: Identifiable, Codable {
+struct RokuDevice: Identifiable, Codable, Equatable {
     let id: String
     let name: String
     let ipAddress: String
